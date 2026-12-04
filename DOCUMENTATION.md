@@ -57,7 +57,6 @@ Example of a config file:
 ```
 
 #### Params
-
 - **String|Object** `config`: The path to the config file or the config object itself. The configuration object containing the following fields:
   - `live_stream_urls` (Object): An object containing the live stream URLs:
     - `video` (String): The URL to the video stream.
